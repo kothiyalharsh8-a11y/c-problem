@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C Language Topics</title>
+  <body>
+
+  <header>C Language Topics</header>
+
+  <div class="intro">
+    <h1>Welcome to C Language</h1>
+    <p>Select a topic below to view related practice problems.</p>
+  </div>
+  <div class="container">
+    <a href="program.html" class="card">Basic Input Output</a>
+    <a href="decision.html" class="card">Decision Control Structure</a>
+    <a href="functions.html" class="card">Functions</a>
+    <a href="loops.html" class="card">Iterative Control Structure (Loops)</a>
+    <a href="arrays.html" class="card">Single Dimension Arrays</a>
+    <a href="multi_arrays.html" class="card">Multi-Dimension Arrays</a>
+    <a href="strings.html" class="card">Strings</a>
+    <a href="structures.html" class="card">Structures</a>
+    <a href="operators.html" class="card">Operators</a>
+  </div>
+  </body>
+  
+  
+  -----------------------------------------------------------------------------------------
+<style >
+  header {
+      background-color: #003a86;
+      color: #ffffff; 
+      text-align: center;
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    /* Intro Section */
+    .intro {
+      
+      background-color: #e0f3ff;
+      padding: 20px;
+      margin: 20px auto;
+      text-align: center;
+      width: 80%;
+      max-width: 800px;
+      border-radius: 30px;
+      border : 1px solid #ff0000;
+      
+    }
+
+    .intro h1 {
+      margin: 0;
+      color: #001aff;
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    .intro p {
+      color: #0011ff;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+   .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    /* Topic Cards */
+    .card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      width: 220px;
+      margin: 15px;
+      padding: 20px;
+      text-align: center;
+      
+      color: #003a86;
+      font-weight: bold;
+
+    }
+
+   
+  h1 {
+    text-align: center;
+    color: #00f7ff;
+    font-weight: 800;
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.9);
+    margin-top: 10px;
+    margin-bottom: 5px;
+  }
+   
+
+
+</style>
+--------------------------------------------------------------------------------------
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>C LANGUAGE - Function-Based Programs</title>
+<style>
+  body {
+    margin: 40px;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url("file:///C:/Users/DELL/Downloads/html-css-collage-concept.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+  }
+
+  h1 {
+    text-align: center;
+    color: #00f7ff;
+    font-weight: 800;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.9);
+    margin-top: 10px;
+    margin-bottom: 5px;
+  }
+
+  ol {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0;
+  }
+
+  li {
+    margin-bottom: 30px;
+    font-size: 1.05em;
+    line-height: 1.6;
+    color: #000000;
+    background: rgba(255, 255, 255, 0.5);
+    padding: 10px;
+    border-radius: 6px;
+  }
+
+  .answer-link {
+    color: #398fff;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 8px;
+    text-decoration: none;
+  }
+
+  .answer-link:hover {
+    text-decoration: underline;
+  }
+
+  textarea {
+    width: 100%;
+    height: 320px;
+    display: none;
+    background-color: #000000;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 4px;
+    margin-top: 10px;
+    font-family: "Courier New", monospace;
+    font-size: 1em;
+    padding: 10px;
+  }
+
+  .back-home {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+  }
+
+  .back-home button {
+    background-color: #01fff2;
+    color: #000;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1em;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .back-home button:hover {
+    background-color: #0076fd;
+  }
+</style>
+</head>
+<body>
+
+<h1>C LANGUAGE - Function-Based Practice Programs</h1>
+
+<ol>
+
+  <li>
+    1. Multiple operations using functions.<br>
+    <span class="answer-link" onclick="toggleAnswer(1)">Answer</span>
+    <textarea id="answer1" readonly>
+#include <stdio.h>
+#include <conio.h>
+
+int input1() {
+    int x;
+    printf("Enter the number: ");
+    scanf("%d", &x);
+    return x;
+}
+
+void output1(int r) {
+    printf("%d", r);
+}
+
+void add1() {
+    int x, y, z;
+    x = input1();
+    y = input1();
+    z = x + y;
+    output1(z);
+}
+
+void sub1() {
+    int x, y, z;
+    x = input1();
+    y = input1();
+    z = x - y;
+    output1(z);
+}
+
+void main1() {
+    clrscr();
+    printf("Addition\\n");
+    add1();
+    printf("\\nSubtraction\\n");
+    sub1();
+}
+    </textarea>
+  </li>
+
+  <li>
+    2. Total of 10 numbers.<br>
+    <span class="answer-link" onclick="toggleAnswer(2)">Answer</span>
+    <textarea id="answer2" readonly>
+#include <stdio.h>
+#include <conio.h>
+
+int num2() {
+    int x;
+    scanf("%d", &x);
+    return x;
+}
+
+void main2() {
+    int i, nums[10];
+    clrscr();
+    for (i = 0; i <= 9; i++) {
+        printf("Enter number %d: ", i + 1);
+        nums[i] = num2();
+    }
+    int sum = 0;
+    for (i = 0; i <= 9; i++) {
+        sum += nums[i];
+    }
+    printf("\\nTotal of 10 numbers = %d\\n", sum);
+}
+    </textarea>
+  </li>
+
+  <li>
+    3. Return array from function.<br>
+    <span class="answer-link" onclick="toggleAnswer(3)">Answer</span>
+    <textarea id="answer3" readonly>
+#include <stdio.h>
+#include <conio.h>
+
+char fun3(int i) {
+    char array[10];
+    int x;
+    for (x = 0; x <= 9; x++) {
+        array[x] = x + 1;
+    }
+    return array[i];
+}
+
+void main3() {
+    int i;
+    char array[10];
+    clrscr();
+    for (i = 0; i <= 9; i++) {
+        array[i] = fun3(i);
+    }
+    for (i = 0; i <= 9; i++) {
+        printf("Number %d: %d\\n", i + 1, array[i]);
+    }
+}
+    </textarea>
+  </li>
+
+  <li>
+    4. Local and global variable programs.<br>
+    <span class="answer-link" onclick="toggleAnswer(4)">Answer</span>
+    <textarea id="answer4" readonly>
+#include <stdio.h>
+#include <math.h>
+
+int global_num4;
+
+void factorial4() {
+    int i, fact = 1;
+    for (i = 1; i <= global_num4; i++)
+        fact *= i;
+    printf("Factorial of %d = %d\\n", global_num4, fact);
+}
+
+void reverse4() {
+    int rev = 0, temp = global_num4;
+    while (temp != 0) {
+        rev = rev * 10 + temp % 10;
+        temp /= 10;
+    }
+    printf("Reverse of %d = %d\\n", global_num4, rev);
+}
+
+void palindrome4() {
+    int rev = 0, temp = global_num4;
+    while (temp != 0) {
+        rev = rev * 10 + temp % 10;
+        temp /= 10;
+    }
+    if (rev == global_num4)
+        printf("%d is a palindrome\\n", global_num4);
+    else
+        printf("%d is not a palindrome\\n", global_num4);
+}
+
+void prime4() {
+    int i, flag = 0;
+    for (i = 2; i <= global_num4 / 2; i++) {
+        if (global_num4 % i == 0) {
+            flag = 1;
+            break;
+        }
+    }
+    if (global_num4 <= 1)
+        printf("%d is not a prime number\\n", global_num4);
+    else if (flag == 0)
+        printf("%d is a prime number\\n", global_num4);
+    else
+        printf("%d is not a prime number\\n", global_num4);
+}
+
+void armstrong4() {
+    int temp = global_num4, sum = 0, rem, digits = 0;
+    while (temp != 0) {
+        digits++;
+        temp /= 10;
+    }
+    temp = global_num4;
+    while (temp != 0) {
+        rem = temp % 10;
+        sum += pow(rem, digits);
+        temp /= 10;
+    }
+    if (sum == global_num4)
+        printf("%d is an Armstrong number\\n", global_num4);
+    else
+        printf("%d is not an Armstrong number\\n", global_num4);
+}
+
+void fibonacci4() {
+    int i, t1 = 0, t2 = 1, next;
+    printf("Fibonacci series up to %d terms: ", global_num4);
+    for (i = 1; i <= global_num4; i++) {
+        printf("%d ", t1);
+        next = t1 + t2;
+        t1 = t2;
+        t2 = next;
+    }
+    printf("\\n");
+}
+
+void main4() {
+    global_num4 = 5;
+    factorial4();
+    reverse4();
+    palindrome4();
+    prime4();
+    armstrong4();
+    fibonacci4();
+}
+    </textarea>
+  </li>
+
+  <li>
+    5. Power of a number.<br>
+    <span class="answer-link" onclick="toggleAnswer(5)">Answer</span>
+    <textarea id="answer5" readonly>
+#include <stdio.h>
+#include <conio.h>
+
+int power5(int n, int p) {
+    int x = 1, i;
+    for (i = 0; i < p; i++)
+        x *= n;
+    return x;
+}
+
+void main5() {
+    int n, p, res;
+    clrscr();
+    printf("Enter base: ");
+    scanf("%d", &n);
+    printf("Enter exponent: ");
+    scanf("%d", &p);
+    res = power5(n, p);
+    printf("Result = %d\\n", res);
+}
+    </textarea>
+  </li>
+
+  <li>
+    6. Swap using Call by Address.<br>
+    <span class="answer-link" onclick="toggleAnswer(6)">Answer</span>
+    <textarea id="answer6" readonly>
+#include <stdio.h>
+
+void swap_address6(int *a, int *b) {
+    int temp = *a;
+    *a = *b;
+    *b = temp;
+}
+
+void main6() {
+    int x = 10, y = 20;
+    printf("Before swapping: x=%d, y=%d\\n", x, y);
+    swap_address6(&x, &y);
+    printf("After swapping: x=%d, y=%d\\n", x, y);
+}
+    </textarea>
+  </li>
+
+  <li>
+    7. Cube of a number.<br>
+    <span class="answer-link" onclick="toggleAnswer(7)">Answer</span>
+    <textarea id="answer7" readonly>
+#include <stdio.h>
+#include <conio.h>
+
+int cube7(int n) {
+    int x = 1, i;
+    for (i = 0; i < 3; i++)
+        x *= n;
+    return x;
+}
+
+void main7() {
+    int n, res;
+    clrscr();
+    printf("Enter number: ");
+    scanf("%d", &n);
+    res = cube7(n);
+    printf("Cube = %d\\n", res);
+}
+    </textarea>
+  </li>
+
+  <li>
+    8. Swap using Call by Function.<br>
+    <span class="answer-link" onclick="toggleAnswer(8)">Answer</span>
+    <textarea id="answer8" readonly>
+#include <stdio.h>
+#include <conio.h>
+
+void swap_function8(int a, int b, int *x, int *y) {
+    int temp = a;
+    a = b;
+    b = temp;
+    *x = a;
+    *y = b;
+}
+
+void main8() {
+    int a = 15, b = 25;
+    printf("Before swapping: a=%d, b=%d\\n", a, b);
+    swap_function8(a, b, &a, &b);
+    printf("After swapping: a=%d, b=%d\\n", a, b);
+}
+    </textarea>
+  </li>
+
+</ol>
+
+<div class="back-home">
+  <button onclick="goHome()">⬅ Main Menu</button>
+</div>
+
+<script>
+  function toggleAnswer(id) {
+    const textarea = document.getElementById("answer" + id);
+    textarea.style.display = textarea.style.display === "block" ? "none" : "block";
+  }
+
+  function goHome() {
+    window.location.href = "index.html";
+  }
+</script>
+
+</body>
+</html>

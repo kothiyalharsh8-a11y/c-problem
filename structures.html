@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C Language Topics</title>
+  <body>
+
+  <header>C Language Topics</header>
+
+  <div class="intro">
+    <h1>Welcome to C Language</h1>
+    <p>Select a topic below to view related practice problems.</p>
+  </div>
+  <div class="container">
+    <a href="program.html" class="card">Basic Input Output</a>
+    <a href="decision.html" class="card">Decision Control Structure</a>
+    <a href="functions.html" class="card">Functions</a>
+    <a href="loops.html" class="card">Iterative Control Structure (Loops)</a>
+    <a href="arrays.html" class="card">Single Dimension Arrays</a>
+    <a href="multi_arrays.html" class="card">Multi-Dimension Arrays</a>
+    <a href="strings.html" class="card">Strings</a>
+    <a href="structures.html" class="card">Structures</a>
+    <a href="operators.html" class="card">Operators</a>
+  </div>
+  </body>
+  
+  
+  -----------------------------------------------------------------------------------------
+<style >
+  header {
+      background-color: #003a86;
+      color: #ffffff; 
+      text-align: center;
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    /* Intro Section */
+    .intro {
+      
+      background-color: #e0f3ff;
+      padding: 20px;
+      margin: 20px auto;
+      text-align: center;
+      width: 80%;
+      max-width: 800px;
+      border-radius: 30px;
+      border : 1px solid #ff0000;
+      
+    }
+
+    .intro h1 {
+      margin: 0;
+      color: #001aff;
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    .intro p {
+      color: #0011ff;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+   .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    /* Topic Cards */
+    .card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      width: 220px;
+      margin: 15px;
+      padding: 20px;
+      text-align: center;
+      color: #003a86;
+      font-weight: bold;
+    }
+
+    
+  h1 {
+    text-align: center;
+    color: #00f7ff;
+    font-weight: 800;
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.9);
+    margin-top: 10px;
+    margin-bottom: 5px;
+  }
+   
+
+
+</style>
+---------------------------------------------------------------------------------------------------------------------
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C LANGUAGE - Structures Practice Programs</title>
+  <style>
+body {
+  margin: 40px;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-image: url("file:///C:/Users/DELL/Downloads/html-css-collage-concept.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+h1 {
+  text-align: center;
+  color: #00f7ff;
+  font-weight: 800;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.9);
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+ol {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0;
+}
+li {
+  margin-bottom: 30px;
+  font-size: 1.05em;
+  line-height: 1.6;
+  color: #000000;
+  background: rgba(255, 255, 255, 0.5);
+  padding: 10px;
+  border-radius: 6px;
+}
+.answer-link {
+  color: #398fff;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 8px;
+  text-decoration: none;
+}
+.answer-link:hover {
+  text-decoration: underline;
+}
+textarea {
+  width: 100%;
+  height: 320px;
+  display: none;
+  background-color: #000000;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  border-radius: 4px;
+  margin-top: 10px;
+  font-family: "Courier New", monospace;
+  font-size: 1em;
+  padding: 10px;
+}
+.back-home {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+.back-home button {
+  background-color: #01fff2;
+  color: #000;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1em;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.back-home button:hover {
+  background-color: #0076fd;
+}
+  </style>
+</head>
+
+<body>
+<h1>C LANGUAGE - Structures Practice Programs</h1>
+
+<ol>
+  <li>1. Enter and display details of 50 employees (ID, Name, Designation).<br>
+    <span class="answer-link" onclick="toggleAnswer(1)">Answer</span>
+    <textarea id="answer1" readonly>
+#include <stdio.h>
+
+struct employee {
+    int id;
+    char name[20];
+    char design[25];
+};
+
+void main() {
+    struct employee emp[50];
+
+    printf("Enter details of 50 employees:\n");
+
+    for (int i = 0; i < 50; i++) {
+        printf("\nEmployee %d:\n", i + 1);
+        printf("Enter ID: ");
+        scanf("%d", &emp[i].id);
+        fflush(stdin);
+
+        printf("Enter Name: ");
+        scanf("%s", emp[i].name);
+        fflush(stdin);
+
+        printf("Enter Designation: ");
+        scanf("%s", emp[i].design);
+    }
+
+    printf("\n\n");
+    printf("| %-5s | %-25s | %-20s |\n", "ID", "Name", "Designation");
+    printf("\n");
+
+    for (int i = 0; i < 50; i++) {
+        printf("| %-5d | %-25s | %-20s |\n", emp[i].id, emp[i].name, emp[i].design);
+    }
+
+    printf("\n");
+}
+    </textarea>
+  </li>
+
+  <li>2. Display only ID and Name of employees.<br>
+    <span class="answer-link" onclick="toggleAnswer(2)">Answer</span>
+    <textarea id="answer2" readonly>
+#include <stdio.h>
+
+struct employee {
+    int id;
+    char name[20];
+    char design[25];
+};
+
+void main() {
+    struct employee emp[50];
+
+    printf("Enter details of employees:\n");
+
+    for (int i = 0; i < 1; i++) {
+        printf("\nEmployee %d:\n", i + 1);
+        printf("Enter ID: ");
+        scanf("%d", &emp[i].id);
+        fflush(stdin);
+
+        printf("Enter Name: ");
+        scanf("%s", emp[i].name);
+        fflush(stdin);
+
+        printf("Enter Designation: ");
+        scanf("%s", emp[i].design);
+    }
+
+    printf("\n-\n");
+    printf("| %-5s | %-25s |\n", "ID", "Name");
+    printf("\n");
+
+    for (int i = 0; i < 1; i++) {
+        printf("| %-5d | %-25s |\n", emp[i].id, emp[i].name);
+    }
+
+    printf("\n");
+}
+    </textarea>
+  </li>
+
+  <li>3. Sort students by roll number and display all details.<br>
+    <span class="answer-link" onclick="toggleAnswer(3)">Answer</span>
+    <textarea id="answer3" readonly>
+#include <stdio.h>
+
+struct student {
+    int roll;
+    char name[20];
+    int fee;
+    char dob[20];
+};
+
+void main() {
+    struct student stu[5], temp;
+
+    printf("Enter details of 5 students:\n");
+
+    for (int i = 0; i < 5; i++) {
+        printf("\nStudent %d:\n", i + 1);
+        printf("Enter Roll Number: ");
+        scanf("%d", &stu[i].roll);
+        fflush(stdin);
+
+        printf("Enter Name: ");
+        scanf("%s", stu[i].name);
+        fflush(stdin);
+
+        printf("Enter Fees: ");
+        scanf("%d", &stu[i].fee);
+        fflush(stdin);
+
+        printf("Enter DOB: ");
+        scanf("%s", stu[i].dob);
+        fflush(stdin);
+    }
+
+    for (int i = 0; i < 5 - 1; i++) {
+        for (int j = i + 1; j < 5; j++) {
+            if (stu[i].roll > stu[j].roll) {
+                temp = stu[i];
+                stu[i] = stu[j];
+                stu[j] = temp;
+            }
+        }
+    }
+
+    printf("\n\n");
+    printf("| %-10s | %-15s | %-10s | %-12s |\n", "Roll No", "Name", "Fee", "DOB");
+    printf("\n");
+
+    for (int i = 0; i < 5; i++) {
+        printf("| %-10d | %-15s | %-10d | %-12s |\n", stu[i].roll, stu[i].name, stu[i].fee, stu[i].dob);
+    }
+
+    printf("\n");
+}
+    </textarea>
+  </li>
+
+  <li>4. Enter and display formatted employee details.<br>
+    <span class="answer-link" onclick="toggleAnswer(4)">Answer</span>
+    <textarea id="answer4" readonly>
+#include <stdio.h>
+
+struct employee {
+    int id;
+    char name[20];
+    char design[25];
+};
+
+void main() {
+    struct employee emp[50];
+
+    printf("Enter details of 50 employees:\n");
+
+    for (int i = 0; i < 50; i++) {
+        printf("\nEmployee %d:\n", i + 1);
+        printf("Enter ID: ");
+        scanf("%d", &emp[i].id);
+        fflush(stdin);
+
+        printf("Enter Name: ");
+        scanf("%s", emp[i].name);
+        fflush(stdin);
+
+        printf("Enter Designation: ");
+        scanf("%s", emp[i].design);
+        fflush(stdin);
+    }
+
+    printf("\n\n");
+    printf("| %-5s | %-25s | %-20s |\n", "ID", "Name", "Designation");
+    printf("\n");
+
+    for (int i = 0; i < 50; i++) {
+        printf("| %-5d | %-25s | %-20s |\n", emp[i].id, emp[i].name, emp[i].design);
+    }
+
+    printf("\n");
+}
+    </textarea>
+  </li>
+</ol>
+
+<div class="back-home">
+  <button onclick="goHome()">⬅ Main Menu</button>
+</div>
+
+<script>
+function toggleAnswer(id) {
+  const textarea = document.getElementById("answer" + id);
+  textarea.style.display = textarea.style.display === "block" ? "none" : "block";
+}
+function goHome() {
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

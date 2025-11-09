@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C Language Topics</title>
+  <body>
+
+  <header>C Language Topics</header>
+
+  <div class="intro">
+    <h1>Welcome to C Language</h1>
+    <p>Select a topic below to view related practice problems.</p>
+  </div>
+  <div class="container">
+    <a href="program.html" class="card">Basic Input Output</a>
+    <a href="decision.html" class="card">Decision Control Structure</a>
+    <a href="functions.html" class="card">Functions</a>
+    <a href="loops.html" class="card">Iterative Control Structure (Loops)</a>
+    <a href="arrays.html" class="card">Single Dimension Arrays</a>
+    <a href="multi_arrays.html" class="card">Multi-Dimension Arrays</a>
+    <a href="strings.html" class="card">Strings</a>
+    <a href="structures.html" class="card">Structures</a>
+    <a href="operators.html" class="card">Operators</a>
+  </div>
+  </body>
+  
+  
+  -----------------------------------------------------------------------------------------
+<style >
+  header {
+      background-color: #003a86;
+      color: #ffffff; 
+      text-align: center;
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    /* Intro Section */
+    .intro {
+      
+      background-color: #e0f3ff;
+      padding: 20px;
+      margin: 20px auto;
+      text-align: center;
+      width: 80%;
+      max-width: 800px;
+      border-radius: 30px;
+      border : 1px solid #ff0000;
+      
+    }
+
+    .intro h1 {
+      margin: 0;
+      color: #001aff;
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    .intro p {
+      color: #0011ff;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+   .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    /* Topic Cards */
+    .card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      width: 220px;
+      margin: 15px;
+      padding: 20px;
+      text-align: center;
+      color: #003a86;
+      font-weight: bold;
+
+    }
+
+    
+
+  h1 {
+    text-align: center;
+    color: #00f7ff;
+    font-weight: 800;
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.9);
+    margin-top: 10px;
+    margin-bottom: 5px;
+  }
+   
+
+
+</style>
+--------------------------------------------------------------------------------------
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>C LANGUAGE - Matrix Programs</title>
+<style>
+  body {
+    margin: 40px;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url("file:///C:/Users/DELL/Downloads/html-css-collage-concept.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+  }
+
+  h1 {
+    text-align: center;
+    color: #00f7ff;
+    font-weight: 800;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.9);
+    margin-top: 10px;
+    margin-bottom: 5px;
+  }
+
+  ol {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0;
+  }
+
+  li {
+    margin-bottom: 30px;
+    font-size: 1.05em;
+    line-height: 1.6;
+    color: #000000;
+    background: rgba(255, 255, 255, 0.5);
+    padding: 10px;
+    border-radius: 6px;
+  }
+
+  .answer-link {
+    color: #398fff;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 8px;
+    text-decoration: none;
+  }
+
+  .answer-link:hover {
+    text-decoration: underline;
+  }
+
+  textarea {
+    width: 100%;
+    height: 320px;
+    display: none;
+    background-color: #000000;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 4px;
+    margin-top: 10px;
+    font-family: "Courier New", monospace;
+    font-size: 1em;
+    padding: 10px;
+  }
+
+  .back-home {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+  }
+
+  .back-home button {
+    background-color: #01fff2;
+    color: #000;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1em;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .back-home button:hover {
+    background-color: #0076fd;
+  }
+</style>
+</head>
+<body>
+
+<h1>C LANGUAGE - Matrix Programs</h1>
+
+<ol>
+  <li>1. Matrix Input Program <span class="answer-link" onclick="toggleAnswer(1)">Answer</span>
+  <textarea id="answer1" readonly>
+#include <stdio.h>
+void main() {
+    int mat[2][2], i, j;
+    printf("Enter 4 numbers: ");
+    for(i=0;i<2;i++){
+        for(j=0;j<2;j++){
+            scanf("%d", &mat[i][j]);
+        }
+    }
+    printf("Matrix:\n");
+    for(i=0;i<2;i++){
+        for(j=0;j<2;j++){
+            printf("%d\t", mat[i][j]);
+        }
+        printf("\n");
+    }
+}
+  </textarea></li>
+
+  <li>2. Matrix Transpose Program <span class="answer-link" onclick="toggleAnswer(2)">Answer</span>
+  <textarea id="answer2" readonly>
+#include <stdio.h>
+void main() {
+    int mat[2][2], trans[2][2], i, j;
+    printf("Enter 4 numbers for 2x2 matrix: ");
+    for(i=0;i<2;i++){
+        for(j=0;j<2;j++){
+            scanf("%d",&mat[i][j]);
+            trans[j][i] = mat[i][j];
+        }
+    }
+    printf("Transpose Matrix:\n");
+    for(i=0;i<2;i++){
+        for(j=0;j<2;j++){
+            printf("%d\t", trans[i][j]);
+        }
+        printf("\n");
+    }
+}
+  </textarea></li>
+
+  <li>3. Matrix Addition Program <span class="answer-link" onclick="toggleAnswer(3)">Answer</span>
+  <textarea id="answer3" readonly>
+#include <stdio.h>
+void main() {
+    int a[2][2], b[2][2], sum[2][2], i, j;
+    printf("Enter 4 numbers for first matrix: ");
+    for(i=0;i<2;i++)
+        for(j=0;j<2;j++)
+            scanf("%d",&a[i][j]);
+    printf("Enter 4 numbers for second matrix: ");
+    for(i=0;i<2;i++)
+        for(j=0;j<2;j++)
+            scanf("%d",&b[i][j]);
+    for(i=0;i<2;i++)
+        for(j=0;j<2;j++)
+            sum[i][j] = a[i][j] + b[i][j];
+    printf("Sum Matrix:\n");
+    for(i=0;i<2;i++){
+        for(j=0;j<2;j++)
+            printf("%d\t", sum[i][j]);
+        printf("\n");
+    }
+}
+  </textarea></li>
+
+  <li>4. Matrix Subtraction Program <span class="answer-link" onclick="toggleAnswer(4)">Answer</span>
+  <textarea id="answer4" readonly>
+#include <stdio.h>
+void main() {
+    int a[2][2], b[2][2], sub[2][2], i, j;
+    printf("Enter 4 numbers for first matrix: ");
+    for(i=0;i<2;i++)
+        for(j=0;j<2;j++)
+            scanf("%d",&a[i][j]);
+    printf("Enter 4 numbers for second matrix: ");
+    for(i=0;i<2;i++)
+        for(j=0;j<2;j++)
+            scanf("%d",&b[i][j]);
+    for(i=0;i<2;i++)
+        for(j=0;j<2;j++)
+            sub[i][j] = a[i][j] - b[i][j];
+    printf("Subtraction Matrix:\n");
+    for(i=0;i<2;i++){
+        for(j=0;j<2;j++)
+            printf("%d\t", sub[i][j]);
+        printf("\n");
+    }
+}
+  </textarea></li>
+
+  <li>5. Matrix Multiplication Program <span class="answer-link" onclick="toggleAnswer(5)">Answer</span>
+  <textarea id="answer5" readonly>
+#include <stdio.h>
+void main() {
+    int a[2][2], b[2][2], mul[2][2], i, j, k;
+    printf("Enter 4 numbers for first matrix: ");
+    for(i=0;i<2;i++)
+        for(j=0;j<2;j++)
+            scanf("%d",&a[i][j]);
+    printf("Enter 4 numbers for second matrix: ");
+    for(i=0;i<2;i++)
+        for(j=0;j<2;j++)
+            scanf("%d",&b[i][j]);
+    for(i=0;i<2;i++){
+        for(j=0;j<2;j++){
+            mul[i][j]=0;
+            for(k=0;k<2;k++)
+                mul[i][j] += a[i][k]*b[k][j];
+        }
+    }
+    printf("Multiplication Matrix:\n");
+    for(i=0;i<2;i++){
+        for(j=0;j<2;j++)
+            printf("%d\t", mul[i][j]);
+        printf("\n");
+    }
+}
+  </textarea></li>
+</ol>
+
+<div class="back-home">
+  <button onclick="goHome()">⬅ Main Menu</button>
+</div>
+
+<script>
+  function toggleAnswer(id) {
+    const textarea = document.getElementById("answer" + id);
+    textarea.style.display = textarea.style.display === "block" ? "none" : "block";
+  }
+
+  function goHome() {
+    window.location.href = "index.html";
+  }
+</script>
+
+</body>
+</html>

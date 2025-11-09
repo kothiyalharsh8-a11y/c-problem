@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C Language Topics</title>
+  <body>
+
+  <header>C Language Topics</header>
+
+  <div class="intro">
+    <h1>Welcome to C Language</h1>
+    <p>Select a topic below to view related practice problems.</p>
+  </div>
+  <div class="container">
+    <a href="program.html" class="card">Basic Input Output</a>
+    <a href="decision.html" class="card">Decision Control Structure</a>
+    <a href="functions.html" class="card">Functions</a>
+    <a href="loops.html" class="card">Iterative Control Structure (Loops)</a>
+    <a href="arrays.html" class="card">Single Dimension Arrays</a>
+    <a href="multi_arrays.html" class="card">Multi-Dimension Arrays</a>
+    <a href="strings.html" class="card">Strings</a>
+    <a href="structures.html" class="card">Structures</a>
+    <a href="operators.html" class="card">Operators</a>
+  </div>
+  </body>
+  
+  
+  -----------------------------------------------------------------------------------------
+<style >
+  header {
+      background-color: #003a86;
+      color: #ffffff; 
+      text-align: center;
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    /* Intro Section */
+    .intro {
+      
+      background-color: #e0f3ff;
+      padding: 20px;
+      margin: 20px auto;
+      text-align: center;
+      width: 80%;
+      max-width: 800px;
+      border-radius: 30px;
+      border : 1px solid #ff0000;
+      
+    }
+
+    .intro h1 {
+      margin: 0;
+      color: #001aff;
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    .intro p {
+      color: #0011ff;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+   .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    /* Topic Cards */
+    .card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      width: 220px;
+      margin: 15px;
+      padding: 20px;
+      text-align: center;
+      color: #003a86;
+      font-weight: bold;
+    
+    }
+
+
+  h1 {
+    text-align: center;
+    color: #00f7ff;
+    font-weight: 800;
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.9);
+    margin-top: 10px;
+    margin-bottom: 5px;
+  }
+   
+
+
+</style>
+--------------------------------------------------------------------------------------
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>C LANGUAGE - String Programs</title>
+<style>
+body {
+  margin: 40px;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-image: url("file:///C:/Users/DELL/Downloads/html-css-collage-concept.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+h1 {
+  text-align: center;
+  color: #00f7ff;
+  font-weight: 800;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.9);
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+ol {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0;
+}
+li {
+  margin-bottom: 30px;
+  font-size: 1.05em;
+  line-height: 1.6;
+  color: #000000;
+  background: rgba(255, 255, 255, 0.5);
+  padding: 10px;
+  border-radius: 6px;
+}
+.answer-link {
+  color: #398fff;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 8px;
+  text-decoration: none;
+}
+.answer-link:hover {
+  text-decoration: underline;
+}
+textarea {
+  width: 100%;
+  height: 320px;
+  display: none;
+  background-color: #000000;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  border-radius: 4px;
+  margin-top: 10px;
+  font-family: "Courier New", monospace;
+  font-size: 1em;
+  padding: 10px;
+}
+.back-home {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+.back-home button {
+  background-color: #01fff2;
+  color: #000;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1em;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.back-home button:hover {
+  background-color: #0076fd;
+}
+</style>
+</head>
+
+<body>
+<h1>C LANGUAGE - String Practice Programs</h1>
+
+<ol>
+  <li>1. Convert a string to uppercase.<br>
+    <span class="answer-link" onclick="toggleAnswer(1)">Answer</span>
+    <textarea id="answer1" readonly>
+#include <stdio.h>
+#include <string.h>
+#include <conio.h>
+
+void main(){
+  char str[50];
+  int i;
+  clrscr();
+  printf("Enter any sentence you like: ");
+  gets(str);
+  for(i=0;str[i];i++){
+    if(str[i]>='a'&& str[i]<='z'){
+      str[i]=str[i]-32;
+    }
+  }
+  printf("Here is the uppercase version of it: %s",str);
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>2. Convert a string to lowercase.<br>
+    <span class="answer-link" onclick="toggleAnswer(2)">Answer</span>
+    <textarea id="answer2" readonly>
+#include <stdio.h>
+#include <string.h>
+#include <conio.h>
+
+void main(){
+  char str[50];
+  int i;
+  clrscr();
+  printf("Enter any sentence you like: ");
+  gets(str);
+  for(i=0;str[i];i++){
+    if(str[i]>='A'&& str[i]<='Z'){
+      str[i]=str[i]+32;
+    }
+  }
+  printf("Here is the lowercase version of it: %s",str);
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>3. Convert a string to sentence case.<br>
+    <span class="answer-link" onclick="toggleAnswer(3)">Answer</span>
+    <textarea id="answer3" readonly>
+#include <stdio.h>
+#include <string.h>
+#include <conio.h>
+
+void main(){
+  char str[50];
+  int i;
+  clrscr();
+  printf("Enter any sentence you like: ");
+  gets(str);
+  if(str[0]>='a' && str[0]<='z')str[0]=str[0]-32;
+  for(i=0;str[i];i++){
+    if(str[i-1]=='.' && str[i]>='a'&& str[i]<='z'){
+      str[i]=str[i]-32;
+    }
+  }
+  printf("Sentence Case: %s",str);
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>4. Convert a string to title case.<br>
+    <span class="answer-link" onclick="toggleAnswer(4)">Answer</span>
+    <textarea id="answer4" readonly>
+#include <stdio.h>
+#include <string.h>
+#include <conio.h>
+
+void main(){
+  char str[50];
+  int i;
+  clrscr();
+  printf("Enter any sentence you like: ");
+  gets(str);
+  if(str[0]>='a' && str[0]<='z')str[0]=str[0]-32;
+  for(i=0;str[i];i++){
+    if((str[i-1]==' ' && str[i]>='a'&& str[i]<='z')||(str[i-1]=='.' && str[i]>='a'&& str[i]<='z')){
+      str[i]=str[i]-32;
+    }
+  }
+  printf("Title Case: %s",str);
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>5. Toggle case of characters.<br>
+    <span class="answer-link" onclick="toggleAnswer(5)">Answer</span>
+    <textarea id="answer5" readonly>
+#include <stdio.h>
+#include <conio.h>
+#include <string.h>
+
+void main(){
+  char str[50];
+  int i,l;
+  clrscr();
+  printf("Enter any sentence you like: ");
+  gets(str);
+  l=strlen(str);
+  for(i=0;i<l;i+=2){
+    if((str[i]<='Z'&& str[i]>='A')|| (str[i]>='a' && str[i]<='z')){
+      if (str[i]<='Z' && str[i]>='A')str[i]=str[i]+32;
+      else if (str[i]<='z' && str[i]>='a')str[i]=str[i]-32;
+    }
+    if(i%3==0)i=i+2;
+  }
+  puts(str);
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>6. Find length of a string.<br>
+    <span class="answer-link" onclick="toggleAnswer(6)">Answer</span>
+    <textarea id="answer6" readonly>
+#include <stdio.h>
+#include <conio.h>
+#include <string.h>
+
+void main(){
+  char str[50];
+  int l;
+  clrscr();
+  printf("Enter the string you like: ");
+  gets(str);
+  l=strlen(str);
+  printf("The final length of your string is %d",l);
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>7. Compare two strings.<br>
+    <span class="answer-link" onclick="toggleAnswer(7)">Answer</span>
+    <textarea id="answer7" readonly>
+#include <stdio.h>
+#include <conio.h>
+#include <string.h>
+
+void main(){
+  char str1[50],str2[50];
+  int l;
+  clrscr();
+  printf("Enter the string 1: ");
+  gets(str1);
+  printf("Enter the string 2: ");
+  gets(str2);
+  l=strcmp(str1,str2);
+  if(l==0)printf("Both strings are same");
+  else printf("Both strings are different");
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>8. Concatenate two strings.<br>
+    <span class="answer-link" onclick="toggleAnswer(8)">Answer</span>
+    <textarea id="answer8" readonly>
+#include <stdio.h>
+#include <conio.h>
+#include <string.h>
+
+void main(){
+  char str1[50],str2[50];
+  clrscr();
+  printf("Enter the string1: ");
+  gets(str1);
+  printf("Enter the string2: ");
+  gets(str2);
+  strcat(str1,str2);
+  printf("Your final string is %s",str1);
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>9. Copy one string into another.<br>
+    <span class="answer-link" onclick="toggleAnswer(9)">Answer</span>
+    <textarea id="answer9" readonly>
+#include <stdio.h>
+#include <conio.h>
+#include <string.h>
+
+void main(){
+  char str1[50],str2[50];
+  clrscr();
+  printf("Enter the string1 you like: ");
+  gets(str1);
+  strcpy(str2,str1);
+  printf("Copied string2:  %s",str2);
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>10. Print a character by index.<br>
+    <span class="answer-link" onclick="toggleAnswer(10)">Answer</span>
+    <textarea id="answer10" readonly>
+#include <stdio.h>
+#include <conio.h>
+#include <string.h>
+
+void main(){
+  char str[50];
+  int l,d;
+  clrscr();
+  printf("Enter the string you like: ");
+  gets(str);
+  l=strlen(str);
+  printf("Which character you want to print(index): ");
+  scanf("%d",&d);
+  if (d<0) printf("Please enter a number greater than or equal to 0 only");
+  else if(d<l)printf("%c",str[d]);
+  else printf("Out of bound");
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>11. Reverse a string.<br>
+    <span class="answer-link" onclick="toggleAnswer(11)">Answer</span>
+    <textarea id="answer11" readonly>
+#include <stdio.h>
+#include <string.h>
+#include <conio.h>
+
+void main(){
+  char str[50];
+  int i, len;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  len = strlen(str);
+  printf("Reversed string: ");
+  for(i = len - 1; i >= 0; i--){
+    printf("%c", str[i]);
+  }
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>12. Check if a string is palindrome.<br>
+    <span class="answer-link" onclick="toggleAnswer(12)">Answer</span>
+    <textarea id="answer12" readonly>
+#include <stdio.h>
+#include <string.h>
+#include <conio.h>
+
+void main(){
+  char str[50];
+  int i, len, flag=0;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  len = strlen(str);
+  for(i=0;i<len/2;i++){
+    if(str[i]!=str[len-i-1]){
+      flag=1;
+      break;
+    }
+  }
+  if(flag==0)printf("Palindrome String");
+  else printf("Not a Palindrome String");
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>13. Count vowels and consonants.<br>
+    <span class="answer-link" onclick="toggleAnswer(13)">Answer</span>
+    <textarea id="answer13" readonly>
+#include <stdio.h>
+#include <string.h>
+#include <conio.h>
+
+void main(){
+  char str[100];
+  int i,v=0,c=0;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  for(i=0;str[i];i++){
+    if((str[i]>='a'&&str[i]<='z')||(str[i]>='A'&&str[i]<='Z')){
+      if(strchr("AEIOUaeiou",str[i]))v++;
+      else c++;
+    }
+  }
+  printf("Vowels: %d\nConsonants: %d",v,c);
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>14. Count number of words.<br>
+    <span class="answer-link" onclick="toggleAnswer(14)">Answer</span>
+    <textarea id="answer14" readonly>
+#include <stdio.h>
+#include <string.h>
+#include <conio.h>
+
+void main(){
+  char str[100];
+  int i,words=1;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  for(i=0;str[i]!='\0';i++){
+    if(str[i]==' '||str[i]=='\n'||str[i]=='\t')words++;
+  }
+  printf("Total words: %d",words);
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>15. Find frequency of each character.<br>
+    <span class="answer-link" onclick="toggleAnswer(15)">Answer</span>
+    <textarea id="answer15" readonly>
+#include <stdio.h>
+#include <string.h>
+#include <conio.h>
+
+void main(){
+  char str[100];
+  int freq[256]={0},i;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  for(i=0;str[i]!='\0';i++){
+    freq[(unsigned char)str[i]]++;
+  }
+  printf("Character frequencies:\\n");
+  for(i=0;i<256;i++){
+    if(freq[i]!=0)printf("%c = %d\\n",i,freq[i]);
+  }
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>16. Remove spaces from a string.<br>
+    <span class="answer-link" onclick="toggleAnswer(16)">Answer</span>
+    <textarea id="answer16" readonly>
+#include <stdio.h>
+#include <string.h>
+#include <conio.h>
+
+void main(){
+  char str[100],res[100];
+  int i,j=0;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  for(i=0;str[i]!='\0';i++){
+    if(str[i]!=' ')res[j++]=str[i];
+  }
+  res[j]='\0';
+  printf("String without spaces: %s",res);
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>17. Count alphabets, digits, and special characters.<br>
+    <span class="answer-link" onclick="toggleAnswer(17)">Answer</span>
+    <textarea id="answer17" readonly>
+#include <stdio.h>
+#include <string.h>
+#include <conio.h>
+
+void main(){
+  char str[100];
+  int i,alpha=0,digits=0,special=0;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  for(i=0;str[i]!='\0';i++){
+    if((str[i]>='a'&&str[i]<='z')||(str[i]>='A'&&str[i]<='Z'))alpha++;
+    else if(str[i]>='0'&&str[i]<='9')digits++;
+    else special++;
+  }
+  printf("Alphabets: %d\\nDigits: %d\\nSpecial Characters: %d",alpha,digits,special);
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>18. Find first occurrence of a character.<br>
+    <span class="answer-link" onclick="toggleAnswer(18)">Answer</span>
+    <textarea id="answer18" readonly>
+#include <stdio.h>
+#include <string.h>
+#include <conio.h>
+
+void main(){
+  char str[100],ch;
+  int i,flag=0;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  printf("Enter character to search: ");
+  scanf("%c",&ch);
+  for(i=0;str[i]!='\0';i++){
+    if(str[i]==ch){
+      printf("Character found at index %d",i);
+      flag=1;
+      break;
+    }
+  }
+  if(flag==0)printf("Character not found");
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>19. Count uppercase and lowercase letters.<br>
+    <span class="answer-link" onclick="toggleAnswer(19)">Answer</span>
+    <textarea id="answer19" readonly>
+#include <stdio.h>
+#include <string.h>
+#include <conio.h>
+
+void main(){
+  char str[100];
+  int i,upper=0,lower=0;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  for(i=0;str[i]!='\0';i++){
+    if(str[i]>='A'&&str[i]<='Z')upper++;
+    else if(str[i]>='a'&&str[i]<='z')lower++;
+  }
+  printf("Uppercase: %d\\nLowercase: %d",upper,lower);
+  getch();
+}
+    </textarea>
+  </li>
+
+  <li>20. Replace vowels with '*'.<br>
+    <span class="answer-link" onclick="toggleAnswer(20)">Answer</span>
+    <textarea id="answer20" readonly>
+#include <stdio.h>
+#include <string.h>
+#include <conio.h>
+
+void main(){
+  char str[100];
+  int i;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  for(i=0;str[i]!='\0';i++){
+    if(strchr("AEIOUaeiou",str[i]))str[i]='*';
+  }
+  printf("String after replacement: %s",str);
+  getch();
+}
+    </textarea>
+  </li>
+</ol>
+
+<div class="back-home">
+  <button onclick="goHome()">⬅ Main Menu</button>
+</div>
+
+<script>
+function toggleAnswer(id) {
+  const textarea = document.getElementById("answer" + id);
+  textarea.style.display = textarea.style.display === "block" ? "none" : "block";
+}
+function goHome() {
+  window.location.href = "index.html";
+}
+</script>
+</body>
+</html>
