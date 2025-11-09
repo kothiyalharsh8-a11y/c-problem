@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C Language Topics</title>
+  <body>
+
+  <header>C Language Topics</header>
+
+  <div class="intro">
+    <h1>Welcome to C Language</h1>
+    <p>Select a topic below to view related practice problems.</p>
+  </div>
+  <div class="container">
+    <a href="program.html" class="card">Basic Input Output</a>
+    <a href="decision.html" class="card">Decision Control Structure</a>
+    <a href="functions.html" class="card">Functions</a>
+    <a href="loops.html" class="card">Iterative Control Structure (Loops)</a>
+    <a href="arrays.html" class="card">Single Dimension Arrays</a>
+    <a href="multi_arrays.html" class="card">Multi-Dimension Arrays</a>
+    <a href="strings.html" class="card">Strings</a>
+    <a href="structures.html" class="card">Structures</a>
+    <a href="operators.html" class="card">Operators</a>
+  </div>
+  </body>
+  </head>
+
+---------------------------------------------------------------------------------------------------------------------
+  <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>C LANGUAGE - Practice Problems</title>
+
+----------------------------------------------------------------------------------------------------------------------
+
+<style>
+  
+  header {
+      background-color: #003a86;
+      color: #ffffff; 
+      text-align: center;
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    /* Intro Section */
+    .intro {
+      
+      background-color: #e0f3ff;
+      padding: 20px;
+      margin: 20px auto;
+      text-align: center;
+      width: 80%;
+      max-width: 800px;
+      border-radius: 30px;
+      border : 1px solid #ff0000;
+      
+    }
+
+    .intro h1 {
+      margin: 0;
+      color: #001aff;
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    .intro p {
+      color: #0011ff;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+   .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    /* Topic Cards */
+    .card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      width: 220px;
+      margin: 15px;
+      padding: 20px;
+      text-align: center;
+      color: #003a86;
+      font-weight: bold;
+    
+    
+    }
+
+  h1 {
+    text-align: center;
+    color: #00f7ff;
+    font-weight: 800;
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.9);
+    margin-top: 10px;
+    margin-bottom: 5px;
+  }
+   
+
+
+body {
+    margin: 40px;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url("file:///C:/Users/DELL/Downloads/html-css-collage-concept.jpg");
+    
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+  }
+
+
+
+
+  ol {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0;
+  }
+
+  li {
+    margin-bottom: 30px;
+    font-size: 1.05em;
+    line-height: 1.6;
+    color: #000000;
+    background: rgba(255, 255, 255, 0.5);
+    padding: 10px;
+    border-radius: 6px;
+  }
+
+  .answer-link {
+    color: #398fff;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 8px;
+    text-decoration: none;
+  }
+
+
+  textarea {
+    width: 100%;
+    height: 260px;
+    display: none;
+    background-color: #000000;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 4px;
+    margin-top: 10px;
+    font-family: "Courier New", monospace;
+    font-size: 1em;
+    padding: 10px;
+  }
+
+ 
+
+  .back-home button {
+    background-color: #01fff2;
+    color: #000;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1em;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .back-home button:hover {
+    background-color: #0076fd;
+  }
+</style>
+</head>
+<body>
+
+<h1>C LANGUAGE - Practice Problems</h1>
+
+<ol>
+  <li>
+    Write a program to print the message: Today I made my first C Program.<br>
+    <span class="answer-link" onclick="toggleAnswer(1)">Answer</span>
+    <textarea id="answer1" readonly>
+#include<stdio.h>
+#include<conio.h>
+void main() {
+    clrscr();
+    printf("Today I made my first C Program");
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to read a character from the keyboard and display it on the screen.<br>
+    <span class="answer-link" onclick="toggleAnswer(2)">Answer</span>
+    <textarea id="answer2" readonly>
+#include<stdio.h>
+// #include<conio.h>
+void main(){
+    char x;
+    // clrscr();
+    printf("Enter your character here: ");
+    x=getch();
+    printf("%c",x);
+    printf("\nYour Character is %c",x);
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to read only 4 characters from the keyboard and display them on separate lines.<br>
+    <span class="answer-link" onclick="toggleAnswer(3)">Answer</span>
+    <textarea id="answer3" readonly>
+#include<stdio.h>
+#include<conio.h>
+void main(){
+    char a,b,c,d;
+    clrscr();
+    printf("Enter 4 Characters you like:- ");
+    scanf("%c%c%c%c",&a,&b,&c,&d);
+    printf("Here are the Characters you entered:- \n%c\n%c\n%c\n%c",a,b,c,d);
+    getch();
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to print your name at the center of the first line.<br>
+    <span class="answer-link" onclick="toggleAnswer(4)">Answer</span>
+    <textarea id="answer4" readonly>
+#include<stdio.h>
+#include<conio.h>
+void main(){
+    clrscr();
+    printf("\t\t\t\t    ");
+    printf("Amanjot");
+    getch();
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to store a single quote and print that variable to show it on the screen.<br>
+    <span class="answer-link" onclick="toggleAnswer(5)">Answer</span>
+    <textarea id="answer5" readonly>
+#include<stdio.h>
+#include<conio.h>
+void main(){
+    char x;
+    clrscr();
+    x='\'';
+    printf("%c",x);
+    getch();
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program for printing your name that blinks 5 times.<br>
+    <span class="answer-link" onclick="toggleAnswer(6)">Answer</span>
+    <textarea id="answer6" readonly>
+#include<stdio.h>
+#include<conio.h>
+#include<windows.h>
+void main(){
+    int i;
+    for(i=0;i<5;i++){
+        printf("Amanjot");
+        Sleep(500);
+        clrscr();
+        Sleep(500);
+    }
+    getch();
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to print your name at the center of the first line again.<br>
+    <span class="answer-link" onclick="toggleAnswer(7)">Answer</span>
+    <textarea id="answer7" readonly>
+#include<stdio.h>
+#include<conio.h>
+void main(){
+    clrscr();
+    printf("\t\t\t\t    ");
+    printf("Amanjot");
+    getch();
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to display the following code output:<br>
+    #include&lt;stdio.h&gt;<br>#include&lt;conio.h&gt;<br>#include&lt;dos.h&gt;<br>void main() { clrscr(); printf("hello,welcome to c"); delay(5000); }<br>
+    <span class="answer-link" onclick="toggleAnswer(8)">Answer</span>
+    <textarea id="answer8" readonly>
+#include<stdio.h>
+#include<conio.h>
+void main(){
+    clrscr();
+    printf("#include<stdio.h>\n#include<conio.h>\n#include<dos.h>\nvoid main () {\nclrscr();\nprintf(\"hello,welcome to c\");\ndelay(5000);\n}");
+    getch();
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to print your name at the center of the page.<br>
+    <span class="answer-link" onclick="toggleAnswer(9)">Answer</span>
+    <textarea id="answer9" readonly>
+#include<stdio.h>
+#include<conio.h>
+void main(){
+    clrscr();
+    printf("\n\n\n\n\n\n\n\n\n\n\n\n");
+    printf("\t\t\t\t    ");
+    printf("Amanjot");
+    getch();
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program that hides your password while typing (shows * instead).<br>
+    <span class="answer-link" onclick="toggleAnswer(10)">Answer</span>
+    <textarea id="answer10" readonly>
+#include <stdio.h>
+#include <conio.h>
+void main() {
+    char password[20];
+    int i = 0;
+    char ch;
+    printf("Enter password: ");
+    while(1) {
+        ch = getch();
+        if(ch == 13) {
+            break;
+        }
+        password[i] = ch;
+        i++;
+        printf("*");
+    }
+    password[i] = '\0';
+    printf("\nYour password is: %s\n", password);
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to display ASCII values of two entered characters.<br>
+    <span class="answer-link" onclick="toggleAnswer(11)">Answer</span>
+    <textarea id="answer11" readonly>
+#include <stdio.h>
+void main() {
+    char ch1, ch2;
+    printf("Enter first character: ");
+    scanf(" %c", &ch1);
+    printf("Enter second character: ");
+    scanf(" %c", &ch2);
+    printf("ASCII value of '%c' = %d\n", ch1, ch1);
+    printf("ASCII value of '%c' = %d\n", ch2, ch2);
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to display ASCII characters from 0 to 127.<br>
+    <span class="answer-link" onclick="toggleAnswer(12)">Answer</span>
+    <textarea id="answer12" readonly>
+#include <stdio.h>
+void main() {
+    int i;
+    printf("ASCII characters from 0 to 127:\n");
+    for(i = 0; i <= 127; i++) {
+        printf("ASCII %3d = %c\n", i, i);
+    }
+}
+    </textarea>
+  </li>
+</ol>
+
+<div class="back-home">
+  <button onclick="goHome()">⬅ Main Menu</button>
+</div>
+
+<script>
+  function toggleAnswer(id) {
+    const textarea = document.getElementById("answer" + id);
+    textarea.style.display = textarea.style.display === "block" ? "none" : "block";
+  }
+
+  function goHome() {
+    window.location.href = "index.html";
+  }
+</script>
+
+</body>
+</html>

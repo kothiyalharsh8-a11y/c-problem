@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C Language Topics</title>
+  <body>
+
+  <header>C Language Topics</header>
+
+  <div class="intro">
+    <h1>Welcome to C Language</h1>
+    <p>Select a topic below to view related practice problems.</p>
+  </div>
+  <div class="container">
+    <a href="program.html" class="card">Basic Input Output</a>
+    <a href="decision.html" class="card">Decision Control Structure</a>
+    <a href="functions.html" class="card">Functions</a>
+    <a href="loops.html" class="card">Iterative Control Structure (Loops)</a>
+    <a href="arrays.html" class="card">Single Dimension Arrays</a>
+    <a href="multi_arrays.html" class="card">Multi-Dimension Arrays</a>
+    <a href="strings.html" class="card">Strings</a>
+    <a href="structures.html" class="card">Structures</a>
+    <a href="operators.html" class="card">Operators</a>
+  </div>
+  </body>
+  
+  
+  -----------------------------------------------------------------------------------------
+<style >
+  header {
+      background-color: #003a86;
+      color: #ffffff; 
+      text-align: center;
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    /* Intro Section */
+    .intro {
+      
+      background-color: #e0f3ff;
+      padding: 20px;
+      margin: 20px auto;
+      text-align: center;
+      width: 80%;
+      max-width: 800px;
+      border-radius: 30px;
+      border : 1px solid #ff0000;
+      
+    }
+
+    .intro h1 {
+      margin: 0;
+      color: #001aff;
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    .intro p {
+      color: #0011ff;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+   .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    /* Topic Cards */
+    .card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      width: 220px;
+      margin: 15px;
+      padding: 20px;
+      text-align: center;
+      color: #003a86;
+      font-weight: bold;
+       }
+
+    
+
+  h1 {
+    text-align: center;
+    color: #00f7ff;
+    font-weight: 800;
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.9);
+    margin-top: 10px;
+    margin-bottom: 5px;
+  }
+   
+
+
+</style>
+
+
+
+
+  -----------------------------------------------------------------------------------------
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>C LANGUAGE - Decision control structure problems</title>
+<style>
+  body {
+    margin: 40px;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url("file:///C:/Users/DELL/Downloads/html-css-collage-concept.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+  }
+
+  h1 {
+    text-align: center;
+    color: #00f7ff;
+    font-weight: 800;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.9);
+    margin-top: 10px;
+    margin-bottom: 5px;
+  }
+
+  ol {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0;
+  }
+
+  li {
+    margin-bottom: 30px;
+    font-size: 1.05em;
+    line-height: 1.6;
+    color: #000000;
+    background: rgba(255, 255, 255, 0.5);
+    padding: 10px;
+    border-radius: 6px;
+  }
+
+  .answer-link {
+    color: #398fff;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 8px;
+    text-decoration: none;
+  }
+
+  .answer-link:hover {
+    text-decoration: underline;
+  }
+
+  textarea {
+    width: 100%;
+    height: 260px;
+    display: none;
+    background-color: #000000;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 4px;
+    margin-top: 10px;
+    font-family: "Courier New", monospace;
+    font-size: 1em;
+    padding: 10px;
+  }
+
+  .back-home {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+  }
+
+  .back-home button {
+    background-color: #01fff2;
+    color: #000;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1em;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .back-home button:hover {
+    background-color: #0076fd;
+  }
+</style>
+</head>
+<body>
+
+<h1>C LANGUAGE - Practice Problems</h1>
+
+<ol>
+  <li>
+    Write a program to check whether a number is positive, negative, or zero.<br>
+    <span class="answer-link" onclick="toggleAnswer(1)">Answer</span>
+    <textarea id="answer1" readonly>
+#include <stdio.h>
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    if(num > 0)
+        printf("Positive");
+    else if(num < 0)
+        printf("Negative");
+    else
+        printf("Zero");
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to check whether a number is even or odd.<br>
+    <span class="answer-link" onclick="toggleAnswer(2)">Answer</span>
+    <textarea id="answer2" readonly>
+#include <stdio.h>
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    if(num % 2 == 0)
+        printf("Even");
+    else
+        printf("Odd");
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to count the number of digits in an entered number.<br>
+    <span class="answer-link" onclick="toggleAnswer(3)">Answer</span>
+    <textarea id="answer3" readonly>
+#include <stdio.h>
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    if(num >= 0 && num < 10)
+        printf("1 digit");
+    else if(num >= 10 && num < 100)
+        printf("2 digits");
+    else if(num >= 100 && num < 1000)
+        printf("3 digits");
+    else if(num >= 1000 && num < 10000)
+        printf("4 digits");
+    else if(num >= 10000 && num < 100000)
+        printf("5 digits");
+    else
+        printf("More than 5 digits");
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to assign grades based on marks.<br>
+    <span class="answer-link" onclick="toggleAnswer(4)">Answer</span>
+    <textarea id="answer4" readonly>
+#include <stdio.h>
+void main() {
+    int marks;
+    printf("Enter marks: ");
+    scanf("%d", &marks);
+    if(marks >= 0 && marks < 40)
+        printf("Fail");
+    else if(marks >= 40 && marks < 60)
+        printf("C Grade");
+    else if(marks >= 60 && marks < 80)
+        printf("B Grade");
+    else if(marks >= 80 && marks <= 100)
+        printf("A Grade");
+    else
+        printf("Invalid Marks");
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to check whether a number has a decimal part.<br>
+    <span class="answer-link" onclick="toggleAnswer(5)">Answer</span>
+    <textarea id="answer5" readonly>
+#include <stdio.h>
+void main() {
+    float num;
+    printf("Enter a number: ");
+    scanf("%f", &num);
+    if((int)num == num)
+        printf("Not a decimal number");
+    else
+        printf("Decimal number");
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to convert a number to its opposite sign.<br>
+    <span class="answer-link" onclick="toggleAnswer(6)">Answer</span>
+    <textarea id="answer6" readonly>
+#include <stdio.h>
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    num = -num;
+    printf("Converted number: %d", num);
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to check whether a character is an alphabet or not.<br>
+    <span class="answer-link" onclick="toggleAnswer(7)">Answer</span>
+    <textarea id="answer7" readonly>
+#include <stdio.h>
+void main() {
+    char ch;
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+    if((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z'))
+        printf("Alphabet");
+    else
+        printf("Not an alphabet");
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to square a negative number or increment a positive number 20 times.<br>
+    <span class="answer-link" onclick="toggleAnswer(8)">Answer</span>
+    <textarea id="answer8" readonly>
+#include <stdio.h>
+void main() {
+    int num, i;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    if(num < 0)
+        printf("Square: %d", num*num);
+    else {
+        for(i=0;i<20;i++)
+            num++;
+        printf("After increment 20 times: %d", num);
+    }
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to find the absolute value of a number.<br>
+    <span class="answer-link" onclick="toggleAnswer(9)">Answer</span>
+    <textarea id="answer9" readonly>
+#include <stdio.h>
+#include <stdlib.h>
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    printf("Absolute value: %d", abs(num));
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to find the greater of two numbers.<br>
+    <span class="answer-link" onclick="toggleAnswer(10)">Answer</span>
+    <textarea id="answer10" readonly>
+#include <stdio.h>
+void main() {
+    int a,b;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a,&b);
+    if(a > b)
+        printf("Greater: %d", a);
+    else
+        printf("Greater: %d", b);
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to check divisibility by 4.<br>
+    <span class="answer-link" onclick="toggleAnswer(11)">Answer</span>
+    <textarea id="answer11" readonly>
+#include <stdio.h>
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    if(num % 4 == 0)
+        printf("Divisible by 4");
+    else
+        printf("Not divisible by 4");
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to check if four entered characters are equal.<br>
+    <span class="answer-link" onclick="toggleAnswer(12)">Answer</span>
+    <textarea id="answer12" readonly>
+#include <stdio.h>
+void main() {
+    char a,b,c,d;
+    printf("Enter 4 characters: ");
+    scanf(" %c %c %c %c", &a,&b,&c,&d);
+    if(a==b && b==c && c==d)
+        printf("All characters are equal");
+    else
+        printf("Characters are not equal");
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to find the greatest of three numbers.<br>
+    <span class="answer-link" onclick="toggleAnswer(13)">Answer</span>
+    <textarea id="answer13" readonly>
+#include <stdio.h>
+void main() {
+    int a,b,c;
+    printf("Enter three numbers: ");
+    scanf("%d %d %d", &a,&b,&c);
+    if(a>b && a>c)
+        printf("Greatest: %d", a);
+    else if(b>c)
+        printf("Greatest: %d", b);
+    else
+        printf("Greatest: %d", c);
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program that prints months according to number of days.<br>
+    <span class="answer-link" onclick="toggleAnswer(14)">Answer</span>
+    <textarea id="answer14" readonly>
+#include <stdio.h>
+void main() {
+    int days;
+    printf("Enter number of days: ");
+    scanf("%d", &days);
+    if(days==30)
+        printf("Months: April, June, September, November");
+    else if(days==31)
+        printf("Months: January, March, May, July, August, October, December");
+    else if(days==28 || days==29)
+        printf("Month: February");
+    else
+        printf("Invalid input");
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to display word form of a single-digit number.<br>
+    <span class="answer-link" onclick="toggleAnswer(15)">Answer</span>
+    <textarea id="answer15" readonly>
+#include <stdio.h>
+void main() {
+    int num;
+    printf("Enter one digit number: ");
+    scanf("%d", &num);
+    switch(num){
+        case 0: printf("Zero"); break;
+        case 1: printf("One"); break;
+        case 2: printf("Two"); break;
+        case 3: printf("Three"); break;
+        case 4: printf("Four"); break;
+        case 5: printf("Five"); break;
+        case 6: printf("Six"); break;
+        case 7: printf("Seven"); break;
+        case 8: printf("Eight"); break;
+        case 9: printf("Nine"); break;
+        default: printf("Invalid input");
+    }
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to find difference between two characters.<br>
+    <span class="answer-link" onclick="toggleAnswer(16)">Answer</span>
+    <textarea id="answer16" readonly>
+#include <stdio.h>
+void main() {
+    char a,b;
+    printf("Enter two characters: ");
+    scanf(" %c %c", &a,&b);
+    if(a==b)
+        printf("Both characters are same");
+    else
+        printf("Difference: %d", a-b);
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to find greatest among three numbers using ternary operator.<br>
+    <span class="answer-link" onclick="toggleAnswer(17)">Answer</span>
+    <textarea id="answer17" readonly>
+#include <stdio.h>
+void main() {
+    int a,b,c,max;
+    printf("Enter three numbers: ");
+    scanf("%d %d %d", &a,&b,&c);
+    max = (a>b) ? ((a>c)?a:c) : ((b>c)?b:c);
+    printf("Greatest: %d", max);
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to print the word form of a two-digit number.<br>
+    <span class="answer-link" onclick="toggleAnswer(18)">Answer</span>
+    <textarea id="answer18" readonly>
+#include <stdio.h>
+void main() {
+    int num, tens, ones;
+    printf("Enter two digit number: ");
+    scanf("%d", &num);
+    tens = num/10;
+    ones = num%10;
+    switch(tens){
+        case 1: printf("One "); break;
+        case 2: printf("Two "); break;
+        case 3: printf("Three "); break;
+        case 4: printf("Four "); break;
+        case 5: printf("Five "); break;
+        case 6: printf("Six "); break;
+        case 7: printf("Seven "); break;
+        case 8: printf("Eight "); break;
+        case 9: printf("Nine "); break;
+    }
+    switch(ones){
+        case 0: printf("Zero"); break;
+        case 1: printf("One"); break;
+        case 2: printf("Two"); break;
+        case 3: printf("Three"); break;
+        case 4: printf("Four"); break;
+        case 5: printf("Five"); break;
+        case 6: printf("Six"); break;
+        case 7: printf("Seven"); break;
+        case 8: printf("Eight"); break;
+        case 9: printf("Nine"); break;
+    }
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to check the type of a character (uppercase, lowercase, digit, special).<br>
+    <span class="answer-link" onclick="toggleAnswer(19)">Answer</span>
+    <textarea id="answer19" readonly>
+#include <stdio.h>
+void main() {
+    char ch;
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+    if(ch>='A' && ch<='Z')
+        printf("Uppercase");
+    else if(ch>='a' && ch<='z')
+        printf("Lowercase");
+    else if(ch>='0' && ch<='9')
+        printf("Number");
+    else
+        printf("Special character");
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to check whether a year is a leap year or not.<br>
+    <span class="answer-link" onclick="toggleAnswer(20)">Answer</span>
+    <textarea id="answer20" readonly>
+#include <stdio.h>
+void main() {
+    int year;
+    printf("Enter year: ");
+    scanf("%d", &year);
+    if((year%4==0 && year%100!=0) || (year%400==0))
+        printf("Leap year");
+    else
+        printf("Not a leap year");
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to check whether a date is valid or not.<br>
+    <span class="answer-link" onclick="toggleAnswer(21)">Answer</span>
+    <textarea id="answer21" readonly>
+#include <stdio.h>
+void main() {
+    int d,m,y,valid=1;
+    printf("Enter date, month, year: ");
+    scanf("%d %d %d",&d,&m,&y);
+    if(m<1 || m>12) valid=0;
+    if(d<1) valid=0;
+    if(m==2){
+        int leap = ((y%4==0 && y%100!=0) || (y%400==0));
+        if((leap && d>29) || (!leap && d>28)) valid=0;
+    }
+    else if(m==4||m==6||m==9||m==11){
+        if(d>30) valid=0;
+    } else if(d>31) valid=0;
+    if(valid) printf("Valid date");
+    else printf("Invalid date");
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to find age difference using DOB and current date.<br>
+    <span class="answer-link" onclick="toggleAnswer(22)">Answer</span>
+    <textarea id="answer22" readonly>
+#include <stdio.h>
+void main() {
+    int bd, bm, by, cd, cm, cy, age;
+    printf("Enter DOB (dd mm yyyy): ");
+    scanf("%d %d %d",&bd,&bm,&by);
+    printf("Enter current date (dd mm yyyy): ");
+    scanf("%d %d %d",&cd,&cm,&cy);
+    age = cy - by;
+    if(cm<bm || (cm==bm && cd<bd)) age--;
+    printf("Age: %d years", age);
+}
+    </textarea>
+  </li>
+
+  <li>
+    Write a program to calculate area and perimeter of a rectangle.<br>
+    <span class="answer-link" onclick="toggleAnswer(23)">Answer</span>
+    <textarea id="answer23" readonly>
+    #include <stdio.h>
+void main() {
+    float l,w;
+    printf("Enter length and width: ");
+    scanf("%f %f",&l,&w);
+    printf("Area: %.2f\n", l*w);
+    printf("Perimeter: %.2f", 2*(l+w));
+
+    }
+
+
+
+
+    </textarea>
+     </li>
+    </ol>
+    <!-- Centered Back to Home button -->
+<div class="back-home">
+  <button onclick="goHome()">⬅ Main Menu</button>
+</div>
+
+<script>
+  function toggleAnswer(id) {
+    const textarea = document.getElementById("answer" + id);
+    textarea.style.display = textarea.style.display === "block" ? "none" : "block";
+  }
+
+  function goHome() {
+    // You can replace 'index.html' with your actual home page URL
+    window.location.href = "index.html";
+  }
+</script>
+
+</body>
+</html>
